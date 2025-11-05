@@ -1,0 +1,66 @@
+ <!-- agr user login hoo gaa tab hii add to cart kr sku -->
+                                <!-- <a href="javascript:;" class="add-to-cart cart" 
+                                    data-product-id="
+                                    style="color: #e5390f; font-weight: bold;">Add to Cart</a> -->
+
+
+
+<!-- agr user login hoo ga tab hii add to cart javascript -->
+<!-- <script>
+    $(document).ready(function () {
+        $('.add-to-cart').click(function () {
+            var productId = $(this).data('product-id');
+
+            $.ajax({
+                url: 'controller/addtocart_cont.php',
+                method: 'POST',
+                data: { product_id: productId },
+                success: function (response) {
+                    alert(response); // you can replace this with toast or modal
+                },
+                error: function () {
+                    alert('Something went wrong while adding to cart.');
+                }
+            });
+        });
+    });
+</script> -->
+
+
+// session_start();
+// include('connection.php');
+
+// $obj = new connection();
+
+// $user_id = $_SESSION['user_id'] ?? null;
+// $product_id = isset($_POST['product_id']) ? intval($_POST['product_id']) : 0;
+
+// if (!$user_id) {
+//     echo "Please login to add products to cart.";
+//     exit;
+// }
+
+// if (!$product_id) {
+//     echo "Invalid product.";
+//     exit;
+// }
+
+// // Check if product already exists
+// $check = $obj->fetch('cart', '*', "product_id = $product_id AND user_id = '$user_id'");
+// if ($check && count($check) > 0) {
+//     echo "Product is already in your cart.";
+// } else {
+//     // Insert with default quantity
+//     $insert = $obj->insert('cart', [
+//         'user_id' => $user_id,
+//         'product_id' => $product_id,
+//         'quantity' => 1
+//     ]);
+
+//     if ($insert) {
+//         echo "Product added to cart successfully.";
+//     } else {
+//         echo "Failed to add product to cart.";
+//     }
+// }
+
